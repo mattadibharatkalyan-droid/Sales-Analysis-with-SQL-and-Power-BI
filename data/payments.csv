@@ -1,0 +1,14 @@
+PaymentID,OrderID,PaymentDate,PaymentMethod,PaymentAmount,PaymentStatus
+1,1001,2026-01-12,Bank Transfer,63512.50,Paid
+2,1002,2026-01-24,Card,40500.00,Paid
+3,1003,2026-02-10,Bank Transfer,132796.00,Paid
+4,1004,,Bank Transfer,18000.00,Partial
+5,1005,2026-03-12,Bank Transfer,154060.00,Paid
+6,1006,2026-03-28,Cheque,78200.00,Paid
+7,1007,2026-04-16,Bank Transfer,82724.00,Paid
+8,1008,,Bank Transfer,25000.00,Partial
+9,1009,2026-05-15,Card,128730.00,Paid
+10,1010,2026-06-02,Bank Transfer,79140.00,Paid
+11,1011,2026-06-18,Bank Transfer,203118.00,Paid
+12,1012,,Bank Transfer,0.00,Pending
+

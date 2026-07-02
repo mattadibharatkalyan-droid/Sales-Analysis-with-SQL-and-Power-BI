@@ -1,0 +1,14 @@
+OrderID,OrderDate,CustomerID,RegionID,OrderStatus
+1001,2026-01-08,1,1,Completed
+1002,2026-01-18,2,1,Completed
+1003,2026-02-04,3,1,Completed
+1004,2026-02-22,4,2,Processing
+1005,2026-03-06,5,2,Completed
+1006,2026-03-21,6,3,Completed
+1007,2026-04-10,1,1,Completed
+1008,2026-04-25,3,4,Processing
+1009,2026-05-09,2,1,Completed
+1010,2026-05-28,4,2,Completed
+1011,2026-06-12,5,2,Completed
+1012,2026-06-24,6,3,Processing
+
